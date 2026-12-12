@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Книжная полка — независимый книжный магазин. Подборки, рецензии и книги для неспешного чтения.">
+  <meta name="theme-color" content="#f3eee5">
+  <title>Книжная полка — истории, которые остаются с нами</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header page-shell" id="top" data-js="menu">
+    <a class="brand" href="#top" aria-label="Книжная полка — на главную">Книжная полка<span>независимый книжный магазин</span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav" data-menu-button data-menu-toggle>
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" data-menu aria-label="Основная навигация">
+      <a href="#collections">Подборки</a>
+      <a href="#bestsellers">Книги</a>
+      <a href="#about">О магазине</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="header-link" href="#contacts">Связаться <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero page-shell" aria-labelledby="hero-title">
+      <div class="hero-image">
+        <img src="images/hero-books.jpg" alt="Тёплый интерьер книжного магазина с деревянными стеллажами и книгами на столе">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light">Независимый книжный магазин</p>
+          <h1 id="hero-title">Истории, которые<br class="desktop-break"> остаются с нами.</h1>
+          <p class="hero-copy">Подборки, рецензии и книги для неспешного чтения.</p>
+          <a class="button button-light" href="#bestsellers">Смотреть каталог <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="hero-index">КНИГИ · ЛЮДИ · ИСТОРИИ</span>
+      </div>
+      <div class="hero-note">
+        <span>01 / МЕСТО ДЛЯ ЧТЕНИЯ</span>
+        <p>Тёплый свет, бумага, дерево, фактура.</p>
+      </div>
+    </section>
+
+    <section class="section page-shell" id="collections" aria-labelledby="collections-title" data-js="tabs">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 / НАШИ ПОДБОРКИ</p>
+          <h2 id="collections-title">Найдите свою историю</h2>
+        </div>
+        <p class="section-intro">Книги, собранные не по рейтингу, а по настроению.</p>
+      </div>
+      <div class="collection-grid">
+        <div class="collection-card collection-card-large">
+          <img src="images/shelf-interior.jpg" alt="Старинные книги на деревянной полке">
+          <div class="collection-caption"><span>01</span><h3>Классика вне времени</h3><p>Истории, к которым возвращаются</p></div>
+          <a class="card-link" href="#bestsellers" aria-label="Перейти к классической литературе"></a>
+        </div>
+        <div class="collection-card">
+          <img src="images/reading-pause.jpg" alt="Читатель держит раскрытую книгу у книжного стеллажа">
+          <div class="collection-caption"><span>02</span><h3>Для тихого вечера</h3><p>Чтение без спешки</p></div>
+          <a class="card-link" href="#bestsellers" aria-label="Перейти к книгам для тихого вечера"></a>
+        </div>
+        <div class="collection-card">
+          <img src="images/paper-texture.jpg" alt="Ряды книг с потёртыми бумажными корешками">
+          <div class="collection-caption"><span>03</span><h3>Красота деталей</h3><p>Издания, которые хочется хранить</p></div>
+          <a class="card-link" href="#bestsellers" aria-label="Перейти к красивым изданиям"></a>
+        </div>
+      </div>
+      <div class="collection-tabs" role="group" aria-label="Фильтр подборок">
+        <button class="text-tab is-active" type="button" aria-pressed="true" data-tab="all" aria-controls="book-catalog">Все подборки</button>
+        <button class="text-tab" type="button" aria-pressed="false" data-tab="classic" aria-controls="book-catalog">Классика</button>
+        <button class="text-tab" type="button" aria-pressed="false" data-tab="mood" aria-controls="book-catalog">По настроению</button>
+        <span class="tabs-note">Выберите категорию, чтобы отфильтровать каталог</span>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="bestsellers" aria-labelledby="books-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / ВЫБОР КНИЖНОЙ ПОЛКИ</p>
+            <h2 id="books-title">Книги, которые советуем</h2>
+          </div>
+          <a class="underlined-link" href="#contacts">Запросить каталог <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="book-slider" data-slider>
+          <div class="book-slider__viewport" id="book-catalog">
+            <div class="book-grid book-slider__track" data-js="modal">
+          <article class="book-card" data-slide data-category="classic">
+            <div class="book-cover cover-one"><span class="cover-small">ИВАН ТУРГЕНЕВ</span><strong>Отцы<br>и дети</strong><span class="cover-bottom">РОМАН</span></div>
+            <p class="book-genre">РУССКАЯ КЛАССИКА</p><h3>Отцы и дети</h3><p class="book-author">Иван Тургенев</p>
+            <p class="book-description">Роман о столкновении поколений, убеждений и характеров.</p>
+            <button class="book-action" type="button" data-book-open="fathers-sons" aria-label="Подробнее о книге «Отцы и дети»">Подробнее <span>↗</span></button>
+          </article>
+          <article class="book-card" data-slide data-category="classic">
+            <div class="book-cover cover-two"><span class="cover-small">ДЖЕЙН ОСТИН</span><strong>Гордость<br>и предубеждение</strong><span class="cover-bottom">РОМАН</span></div>
+            <p class="book-genre">ЗАРУБЕЖНАЯ КЛАССИКА</p><h3>Гордость и предубеждение</h3><p class="book-author">Джейн Остин</p>
+            <p class="book-description">Тонкая история о чувствах, выборе и первом впечатлении.</p>
+            <button class="book-action" type="button" data-book-open="pride-prejudice" aria-label="Подробнее о книге «Гордость и предубеждение»">Подробнее <span>↗</span></button>
+          </article>
+          <article class="book-card" data-slide data-category="mood">
+            <div class="book-cover cover-three"><span class="cover-small">АНТУАН ДЕ СЕНТ-ЭКЗЮПЕРИ</span><strong>Маленький<br>принц</strong><span class="cover-bottom">СКАЗКА</span></div>
+            <p class="book-genre">ФИЛОСОФСКАЯ ПРОЗА</p><h3>Маленький принц</h3><p class="book-author">Антуан де Сент-Экзюпери</p>
+            <p class="book-description">Небольшая книга о самом важном, увиденном сердцем.</p>
+            <button class="book-action" type="button" data-book-open="little-prince" aria-label="Подробнее о книге «Маленький принц»">Подробнее <span>↗</span></button>
+          </article>
+          <article class="book-card" data-slide data-category="classic">
+            <div class="book-cover cover-four"><span class="cover-small">ФЁДОР ДОСТОЕВСКИЙ</span><strong>Белые<br>ночи</strong><span class="cover-bottom">ПОВЕСТЬ</span></div>
+            <p class="book-genre">РУССКАЯ ПРОЗА</p><h3>Белые ночи</h3><p class="book-author">Фёдор Достоевский</p>
+            <p class="book-description">Мечтательная повесть о случайной встрече и надежде.</p>
+            <button class="book-action" type="button" data-book-open="white-nights" aria-label="Подробнее о книге «Белые ночи»">Подробнее <span>↗</span></button>
+          </article>
+            </div>
+          </div>
+          <div class="book-slider__controls">
+            <button type="button" data-slider-prev aria-label="Предыдущие книги">←</button>
+            <span data-slider-counter aria-live="polite">1–4 / 4</span>
+            <button type="button" data-slider-next aria-label="Следующие книги">→</button>
+          </div>
+        </div>
+        <div class="book-modal" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="book-modal-title" aria-describedby="book-modal-description" hidden>
+          <button class="book-modal__backdrop" type="button" data-modal-close aria-label="Закрыть окно"></button>
+          <div class="book-modal__panel">
+            <button class="book-modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+            <p class="eyebrow">КНИЖНАЯ ПОЛКА / КАРТОЧКА КНИГИ</p>
+            <h3 id="book-modal-title">Название книги</h3>
+            <p id="book-modal-description">Здесь будет подробное описание выбранной книги, информация об авторе и дополнительные сведения.</p>
+            <span class="book-modal__note">Описание выбранной книги из каталога.</span>
+          </div>
+        </div>
+        <p class="catalog-note">* Примеры книг для демонстрации вёрстки. Наличие и цены уточняются у магазина.</p>
+      </div>
+    </section>
+
+    <section class="section page-shell about-section" id="about" aria-labelledby="about-title">
+      <div class="about-photo">
+        <img src="images/reading-pause.jpg" alt="Открытая книга на фоне книжных полок">
+        <span>НЕ ТОРОПИТЕСЬ. ВЫБИРАЙТЕ.</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">03 / О НАС</p>
+        <h2 id="about-title">Магазин для тех,<br>кто любит оставаться<br>наедине с книгой.</h2>
+        <p>«Книжная полка» — небольшое независимое пространство для читателей. Мы собираем книги, которые хочется обсуждать, перечитывать и дарить близким.</p>
+        <p>Здесь нет случайных страниц: только внимательные подборки, красивые издания и удовольствие от чтения.</p>
+        <a class="underlined-link" href="#contacts">Познакомиться ближе <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Цитата о чтении">
+      <div class="page-shell">
+        <p class="eyebrow">НЕБОЛЬШАЯ МЫСЛЬ О БОЛЬШОМ</p>
+        <blockquote>«Книги — корабли мысли, странствующие по волнам времени».</blockquote>
+        <span>ФРЭНСИС БЭКОН</span>
+      </div>
+    </section>
+
+    <section class="section page-shell faq-section" id="faq" aria-labelledby="faq-title" data-js="accordion">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 / ПЕРЕД ПОКУПКОЙ</p><h2 id="faq-title">Частые вопросы</h2></div>
+        <p class="section-intro">Если не нашли ответ — напишите нам.</p>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">Можно ли попросить подобрать книгу? <span aria-hidden="true">＋</span></button></h3>
+          <div class="faq-answer" id="faq-answer-1" hidden><p>Конечно. Расскажите, что вам нравится читать, и мы предложим несколько вариантов по жанру, настроению или теме.</p></div>
+        </article>
+        <article class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">Есть ли у вас подарочные сертификаты? <span aria-hidden="true">＋</span></button></h3>
+          <div class="faq-answer" id="faq-answer-2" hidden><p>Да, можно оформить сертификат на удобную сумму. Подробности и доступные форматы уточняйте у консультанта.</p></div>
+        </article>
+        <article class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Как узнать о наличии конкретной книги? <span aria-hidden="true">＋</span></button></h3>
+          <div class="faq-answer" id="faq-answer-3" hidden><p>Напишите название и автора через форму связи или по указанным контактам — мы проверим наличие и ответим.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div class="page-shell contact-inner">
+        <div><p class="eyebrow eyebrow-light">05 / БУДЕМ НА СВЯЗИ</p><h2>Пусть следующая<br>история начнётся здесь.</h2></div>
+        <div class="contact-details">
+          <p>Есть вопрос или ищете особенную книгу?</p>
+          <form class="contact-form" data-form novalidate>
+            <label>Ваше имя<input name="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" placeholder="name@example.com"></label>
+            <label class="contact-consent"><input name="agreement" type="checkbox"> Согласен(на) на обработку данных для ответа на обращение</label>
+            <button class="contact-submit" type="submit">Отправить сообщение <span aria-hidden="true">↗</span></button>
+            <p class="form-message" data-form-message aria-live="polite"></p>
+          </form>
+          <span>Учебная форма: данные никуда не отправляются.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer page-shell">
+    <a class="footer-brand" href="#top">Книжная полка</a>
+    <p>Место, где хочется задержаться.</p>
+    <div class="footer-bottom">
+      <span>© 2026 · КОНЦЕПЦИЯ КНИЖНОГО МАГАЗИНА</span>
+      <span class="js-status">Диагностика: <strong data-js-status>проверяем подключение...</strong></span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <aside class="cookie-notice" data-cookie-notice role="status" aria-label="Уведомление об использовании cookies" hidden>
+    <div><strong>Небольшое уведомление</strong><p>Это учебное уведомление о настройках сайта. Нажмите «Понятно», чтобы закрыть его.</p></div>
+    <button type="button" data-cookie-accept>Понятно</button>
+  </aside>
+</body>
+</html>
